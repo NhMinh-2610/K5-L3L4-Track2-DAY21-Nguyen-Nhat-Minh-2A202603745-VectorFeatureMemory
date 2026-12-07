@@ -151,4 +151,5 @@ Tra cứu hiệu lực ngày 07/12/2026: TT09 đã hết hiệu lực **một ph
 
 ## Ghi chú dùng AI
 
-OpenAI Codex và plugin Superpowers được dùng để đọc yêu cầu, chuẩn bị môi trường, chạy CLI, phân tích CSV/JSON và soạn báo cáo. Số đo được sinh bằng `lab.py` gốc trên máy người học, đối chiếu theo tham số/timestamp, lặp đồ thị HNSW và kiểm đủ các SLO chưa làm tròn; không tự tạo số liệu hay sửa frozen/results. Người nộp cần đọc, hiểu và chịu trách nhiệm cho lập luận. PaySim: Lopez-Rojas, Elmir, Axelsson (2016), CC-BY-SA-4.0; Cohere/VectorDBBench chỉ là proxy độ khó, không phải giao dịch khách hàng.
+OpenAI Codex được dùng để đọc yêu cầu, hướng dẫn làm bài lab
+
